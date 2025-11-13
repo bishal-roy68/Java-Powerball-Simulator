@@ -20,12 +20,3 @@ This is my first project for CIS-296. It’s a PowerBall lottery simulator writt
 ![Unit Tests](screenshot-tests.png)
 
 ---
-
-## My self-assessment (Rubric)
-**I believe that I have covered all the arts of the project:**
-- Allows users to have self pick tickets and validates: 5/5
-- Allows users to X number of random tickets: 5/5
-- Keeps looping and grand totals spend, won, lost: 5/5
-- Tests all the code (aside from user input code) - MUST test winnings: 5/5
-
-**Overall, I would give myself a total score of 20/20**
