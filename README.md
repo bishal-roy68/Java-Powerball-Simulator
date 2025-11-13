@@ -9,6 +9,31 @@ This is my first project for CIS-296. It’s a PowerBall lottery simulator writt
 - At the end the program shows how much you spent, won, and lost!
 - The program includes JUnit tests for the main methods.
 
+###How the Simulator Works:
+- Generates 5 white balls (numbers 1–69)
+- Generates 1 Powerball (number 1–26)
+- Uses a Ticket object to store the player’s numbers
+- Compares the player’s ticket with the random drawing
+- Outputs the total matches and prize category
+- Uses Java OOP concepts (classes, methods, and encapsulation)
+
+###Features:
+- Random Powerball number generator
+- Player ticket creation (fixed or auto-generated)
+- Matching logic for all Powerball rules
+- Clean program output
+- Optional JUnit test for the game logic
+- Simple object-oriented design
+
+###How to Run the Program:
+- Open a terminal inside the src/ folder
+- Compile all files: "javac *.java */*/*.java"
+- Run the main program: "java Main"
+
+###Notes:
+
+This project helped me practice Java fundamentals like loops, arrays, random number generation, and basic testing. It also gave me good experience organizing Java files into packages and writing cleaner, modular code.
+
 ---
 
 ## Screenshots:
